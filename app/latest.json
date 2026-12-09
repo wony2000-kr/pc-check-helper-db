@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "product": "pc-check-helper",
+  "version": "0.6.0",
+  "file": "PC-Check-Helper-Setup-0.6.0.exe",
+  "url": "https://github.com/wony2000-kr/pc-check-helper-db/releases/download/v0.6.0/PC-Check-Helper-Setup-0.6.0.exe",
+  "page": "https://github.com/wony2000-kr/pc-check-helper-db/releases/tag/v0.6.0",
+  "size": 101303623,
+  "sha256": "822b3fa8291eea98e907a72689bd4258ca740e131fe9713b21015ccf8adca3e7",
+  "notes": [
+    "라이선스 키 등록([설정 > 라이선스]): 키가 있어야 끄기·바꾸기·잔재 정리와 AI 묻기를 쓸 수 있습니다. 점검·판정 보기·되돌리기는 키 없이도 됩니다.",
+    "새 버전 안내: 하루 한 번 새 버전을 확인하고, [지금 설치]를 누르면 받아서 확인한 뒤 자동으로 설치합니다."
+  ],
+  "publishedAt": "2026-12-09T05:07:44.351Z"
+}
