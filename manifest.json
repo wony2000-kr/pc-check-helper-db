@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "version": 2026120802,
-  "updatedAt": "2026-12-08",
-  "entries": 63,
+  "version": 2026120901,
+  "updatedAt": "2026-12-09",
+  "entries": 70,
   "file": "verdict-db.json",
-  "size": 31828,
-  "sha256": "487c8c870635e72ba5a3c1d83c228a17cf37060180cc358346d5cd82fe07f68a",
+  "size": 35416,
+  "sha256": "bcf15157c377c2569393eaedbb7453bef6112ee2a83a4e4c4d91ea2bbe85c099",
   "minAppVersion": "0.5.0",
-  "publishedAt": "2026-12-09T02:21:45.335Z"
+  "publishedAt": "2026-12-09T04:15:22.310Z"
 }
