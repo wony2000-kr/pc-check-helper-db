@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "product": "shift-scheduler",
+  "version": "1.0.0",
+  "file": "Shift-Scheduler-Setup-1.0.0.exe",
+  "url": "https://github.com/wony2000-kr/pc-check-helper-db/releases/download/shift-scheduler-v1.0.0/Shift-Scheduler-Setup-1.0.0.exe",
+  "page": "https://github.com/wony2000-kr/pc-check-helper-db/releases/tag/shift-scheduler-v1.0.0",
+  "size": 101673644,
+  "sha256": "8d6c117a4853b3474befc3344673d6ace357b4758e8a8043e38b294982acb540",
+  "notes": [
+    "교대근무 스케줄러를 설치형·무설치형 프로그램으로 제공합니다."
+  ],
+  "publishedAt": "2026-12-10T01:48:31.402Z"
+}
