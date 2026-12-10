@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "product": "stitch",
+  "version": "1.1.0",
+  "file": "Stitch-Setup-1.1.0.exe",
+  "url": "https://github.com/wony2000-kr/pc-check-helper-db/releases/download/stitch-v1.1.0/Stitch-Setup-1.1.0.exe",
+  "page": "https://github.com/wony2000-kr/pc-check-helper-db/releases/tag/stitch-v1.1.0",
+  "size": 101370148,
+  "sha256": "138ff05d0dbdda1b8e3a91b61bc61586c32949f5bc34af31a0d67117895ae78e",
+  "notes": [
+    "Stitch를 Windows 설치형·무설치형 프로그램으로 제공합니다. 새 버전이 나오면 프로그램 위쪽에 안내가 뜹니다."
+  ],
+  "publishedAt": "2026-12-10T05:54:57.425Z"
+}
