@@ -1,18 +1,18 @@
 {
   "format": 1,
   "product": "heartbeat",
-  "version": "1.21.2",
-  "file": "Heartbeat-Setup-1.21.2.exe",
-  "url": "https://github.com/wony2000-kr/pc-check-helper-db/releases/download/heartbeat-v1.21.2/Heartbeat-Setup-1.21.2.exe",
-  "page": "https://github.com/wony2000-kr/pc-check-helper-db/releases/tag/heartbeat-v1.21.2",
-  "size": 187455612,
-  "sha256": "3c721298c5c6d0e0d3ff60a05e8195245c0c7650a2b79eec11db504cd8bf0735",
+  "version": "1.21.3",
+  "file": "Heartbeat-Setup-1.21.3.exe",
+  "url": "https://github.com/wony2000-kr/pc-check-helper-db/releases/download/heartbeat-v1.21.3/Heartbeat-Setup-1.21.3.exe",
+  "page": "https://github.com/wony2000-kr/pc-check-helper-db/releases/tag/heartbeat-v1.21.3",
+  "size": 187455947,
+  "sha256": "1fd91f1ba78ce364c8460526af20b1eafad80c9ac12e6662617dc4f97e107427",
   "notes": [
-    "깨진 이미지 점검에 \"상품 상세 주소 예시\"를 추가했습니다. 상품 상세 주소를 형태별로 하나씩만 붙여 넣으면, 메인·목록 페이지와 사이트맵에서 같은 형태의 상품을 찾아 업체(매장)별로 무작위로 골라 확인합니다. 파라미터를 따로 지정하지 않아도 되고, 브라우저를 띄우지 않아 가볍습니다.",
-    "이미지 서버(도메인)는 직접 입력하지 않아도 페이지에서 찾아 점검하며, 처음 보는 이미지 도메인이 나오면 \"이미지 점검\" 탭에 표시합니다.",
-    "이미지를 업체·매장 폴더별로 골고루 뽑도록 개선했습니다.",
-    "사용 가이드 개정(v1.21.2): 상품 상세 주소 예시 안내 추가",
+    "깨진 이미지 점검에서 화면에 나오지 않는 이미지(페이지 스크립트 안의 글자 조각, 예: `'+item.name+'`)를 깨진 이미지로 잘못 세던 문제를 고쳤습니다.",
+    "상품 링크가 `javascript:` 함수 호출 형태(링크를 눌러 새 창으로 상품 상세를 여는 방식)인 쇼핑몰에서도 상품 상세 주소를 찾습니다.",
+    "상품 링크가 스크립트로 그려지는 사이트에서도 상품 상세를 찾을 수 있도록, \"실제 브라우저로 열어서 확인\"을 켠 사이트는 목록 페이지를 브라우저로 열어 상품 링크를 찾습니다.",
+    "사용 가이드 개정(v1.21.3): 상품 상세 주소 예시 안내 보강",
     "새 버전은 모든 구매자에게 무료로 제공됩니다."
   ],
-  "publishedAt": "2026-12-15T07:20:43.711Z"
+  "publishedAt": "2026-12-15T07:43:37.427Z"
 }
