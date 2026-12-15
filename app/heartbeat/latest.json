@@ -1,19 +1,16 @@
 {
   "format": 1,
   "product": "heartbeat",
-  "version": "1.21.0",
-  "file": "Heartbeat-Setup-1.21.0.exe",
-  "url": "https://github.com/wony2000-kr/pc-check-helper-db/releases/download/heartbeat-v1.21.0/Heartbeat-Setup-1.21.0.exe",
-  "page": "https://github.com/wony2000-kr/pc-check-helper-db/releases/tag/heartbeat-v1.21.0",
-  "size": 187451998,
-  "sha256": "8bb085e822ddce041b35bd588775471886dd5731335b1f68807268d4ca8358d4",
+  "version": "1.21.1",
+  "file": "Heartbeat-Setup-1.21.1.exe",
+  "url": "https://github.com/wony2000-kr/pc-check-helper-db/releases/download/heartbeat-v1.21.1/Heartbeat-Setup-1.21.1.exe",
+  "page": "https://github.com/wony2000-kr/pc-check-helper-db/releases/tag/heartbeat-v1.21.1",
+  "size": 187451809,
+  "sha256": "78bcce507afd8d375bfa060883b3de5028f8fb451d70422bde6a82f44d702b2f",
   "notes": [
-    "깨진 이미지 점검 추가 (선택, 사이트마다 켬): 사이트 첫 화면과 추가로 적은 페이지, 사이트맵에서 뽑은 몇 페이지를 열어 이미지 주소를 모으고, 그중 일부가 실제로 있는지 확인합니다. 이미지는 내려받지 않고 \"있는지\"만 확인하므로 사이트에 주는 부담이 거의 없습니다.",
-    "깨진 이미지가 정한 개수(기본 3개) 이상이면 이메일·Windows 알림으로 알리고, 다시 정상이 되면 복구 알림을 보냅니다. 깨진 이미지는 \"이미지 서버 + 앞쪽 폴더\"로 묶어 보여 주므로, 같은 업체·매장 코드가 반복되면 그 업체의 이미지가 통째로 없어진 것을 알아볼 수 있습니다.",
-    "새 \"이미지 점검\" 탭에서 사이트별 최근 결과를 보고 [지금 점검]으로 바로 확인할 수 있습니다. 특정 글자가 들어간 이미지만 확인하거나, 이미지가 많은 페이지를 직접 적어 둘 수도 있습니다.",
-    "스크립트로 그려지는 이미지도 확인할 수 있습니다(\"실제 브라우저로 열어서 확인\"을 켠 사이트).",
-    "사용 가이드 개정(v1.21.0): 이미지 점검 안내 추가, 설치할 때 백신 검사 안내 보강",
+    "앱 안 업데이트의 [지금 설치]가 일부 보안 프로그램(V3 등)에 차단되던 문제를 개선했습니다. 설치 파일을 더 단순한 방식으로 실행하며, 설치가 막히면 새 설치 파일을 직접 실행해 같은 폴더에 설치하시면 됩니다.",
+    "사용 가이드 개정(v1.21.1): 업데이트 설치 안내 보강",
     "새 버전은 모든 구매자에게 무료로 제공됩니다."
   ],
-  "publishedAt": "2026-12-15T06:46:25.531Z"
+  "publishedAt": "2026-12-15T07:00:24.290Z"
 }
