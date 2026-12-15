@@ -1,18 +1,16 @@
 {
   "format": 1,
   "product": "heartbeat",
-  "version": "1.21.3",
-  "file": "Heartbeat-Setup-1.21.3.exe",
-  "url": "https://github.com/wony2000-kr/pc-check-helper-db/releases/download/heartbeat-v1.21.3/Heartbeat-Setup-1.21.3.exe",
-  "page": "https://github.com/wony2000-kr/pc-check-helper-db/releases/tag/heartbeat-v1.21.3",
-  "size": 187455947,
-  "sha256": "1fd91f1ba78ce364c8460526af20b1eafad80c9ac12e6662617dc4f97e107427",
+  "version": "1.21.4",
+  "file": "Heartbeat-Setup-1.21.4.exe",
+  "url": "https://github.com/wony2000-kr/pc-check-helper-db/releases/download/heartbeat-v1.21.4/Heartbeat-Setup-1.21.4.exe",
+  "page": "https://github.com/wony2000-kr/pc-check-helper-db/releases/tag/heartbeat-v1.21.4",
+  "size": 187456698,
+  "sha256": "c72b811eeaa6e83fe19b226c1977b91cf31f7bfbfd20071d90dd1961e0d794d0",
   "notes": [
-    "깨진 이미지 점검에서 화면에 나오지 않는 이미지(페이지 스크립트 안의 글자 조각, 예: `'+item.name+'`)를 깨진 이미지로 잘못 세던 문제를 고쳤습니다.",
-    "상품 링크가 `javascript:` 함수 호출 형태(링크를 눌러 새 창으로 상품 상세를 여는 방식)인 쇼핑몰에서도 상품 상세 주소를 찾습니다.",
-    "상품 링크가 스크립트로 그려지는 사이트에서도 상품 상세를 찾을 수 있도록, \"실제 브라우저로 열어서 확인\"을 켠 사이트는 목록 페이지를 브라우저로 열어 상품 링크를 찾습니다.",
-    "사용 가이드 개정(v1.21.3): 상품 상세 주소 예시 안내 보강",
+    "깨진 이미지 점검에서 광고·방문 분석 스크립트가 불러오는 추적용 주소(1픽셀 이미지)를 깨진 이미지로 잘못 세던 문제를 고쳤습니다. 확장자가 없는 다른 도메인의 주소는 점검에서 제외하고, 이미지 파일(jpg·png 등)은 새 도메인이어도 점검합니다.",
+    "사용 가이드 개정(v1.21.4)",
     "새 버전은 모든 구매자에게 무료로 제공됩니다."
   ],
-  "publishedAt": "2026-12-15T07:43:37.427Z"
+  "publishedAt": "2026-12-15T08:00:52.553Z"
 }
