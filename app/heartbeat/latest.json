@@ -1,16 +1,16 @@
 {
   "format": 1,
   "product": "heartbeat",
-  "version": "1.21.7",
-  "file": "Heartbeat-Setup-1.21.7.exe",
-  "url": "https://github.com/wony2000-kr/pc-check-helper-db/releases/download/heartbeat-v1.21.7/Heartbeat-Setup-1.21.7.exe",
-  "page": "https://github.com/wony2000-kr/pc-check-helper-db/releases/tag/heartbeat-v1.21.7",
-  "size": 187460008,
-  "sha256": "45d0205e574660058feb23bdd34f8588fbce8e8dc18c774b539b5b778c2865e6",
+  "version": "1.21.8",
+  "file": "Heartbeat-Setup-1.21.8.exe",
+  "url": "https://github.com/wony2000-kr/pc-check-helper-db/releases/download/heartbeat-v1.21.8/Heartbeat-Setup-1.21.8.exe",
+  "page": "https://github.com/wony2000-kr/pc-check-helper-db/releases/tag/heartbeat-v1.21.8",
+  "size": 187461544,
+  "sha256": "ab99b0d63bf881e0f2afc78ca64bb258485f52d5a4e2fc46a0fbab8aa414c1e6",
   "notes": [
-    "보안 점검의 심각도를 공개된 점검 도구(OWASP ZAP)의 위험도에 맞춰 정리했습니다. HSTS 헤더 없음, http에서 https로 넘어가지 않음, https 페이지의 http 스크립트·스타일 불러오기는 '낮음'으로, 다른 사이트가 페이지를 액자처럼 끼워 넣을 수 있는 경우(클릭재킹 방어 없음)는 '보통'으로 바뀝니다. '낮음' 항목은 이메일·Windo",
-    "사용 가이드 9장(보안 점검)의 심각도 표를 새 기준에 맞췄습니다(사용 가이드 개정 v1.21.7).",
+    "보안 점검에서 쿠키의 Secure·HttpOnly·SameSite 속성 누락은 쿠키 이름과 관계없이 모두 '낮음'으로 표시합니다. 공개된 점검 도구(OWASP ZAP 등)도 같은 등급으로 보며, 로그인과 무관한 쿠키 때문에 이메일·Windows 알림이 오는 일이 없어집니다. 항목은 화면에서 계속 확인할 수 있습니다.",
+    "사용 가이드 9장(보안 점검)의 심각도 표를 새 기준에 맞췄습니다(사용 가이드 개정 v1.21.8).",
     "새 버전은 모든 구매자에게 무료로 제공됩니다."
   ],
-  "publishedAt": "2026-12-22T03:33:32.437Z"
+  "publishedAt": "2026-12-22T04:08:48.643Z"
 }
