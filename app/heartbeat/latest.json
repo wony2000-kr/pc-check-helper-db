@@ -1,16 +1,16 @@
 {
   "format": 1,
   "product": "heartbeat",
-  "version": "1.21.8",
-  "file": "Heartbeat-Setup-1.21.8.exe",
-  "url": "https://github.com/wony2000-kr/pc-check-helper-db/releases/download/heartbeat-v1.21.8/Heartbeat-Setup-1.21.8.exe",
-  "page": "https://github.com/wony2000-kr/pc-check-helper-db/releases/tag/heartbeat-v1.21.8",
-  "size": 187461544,
-  "sha256": "ab99b0d63bf881e0f2afc78ca64bb258485f52d5a4e2fc46a0fbab8aa414c1e6",
+  "version": "1.21.10",
+  "file": "Heartbeat-Setup-1.21.10.exe",
+  "url": "https://github.com/wony2000-kr/pc-check-helper-db/releases/download/heartbeat-v1.21.10/Heartbeat-Setup-1.21.10.exe",
+  "page": "https://github.com/wony2000-kr/pc-check-helper-db/releases/tag/heartbeat-v1.21.10",
+  "size": 187459947,
+  "sha256": "3d4e131899aee1d065f163d15310257da7404e6e2ba5649141a8f0744e3d932a",
   "notes": [
-    "보안 점검에서 쿠키의 Secure·HttpOnly·SameSite 속성 누락은 쿠키 이름과 관계없이 모두 '낮음'으로 표시합니다. 공개된 점검 도구(OWASP ZAP 등)도 같은 등급으로 보며, 로그인과 무관한 쿠키 때문에 이메일·Windows 알림이 오는 일이 없어집니다. 항목은 화면에서 계속 확인할 수 있습니다.",
-    "사용 가이드 9장(보안 점검)의 심각도 표를 새 기준에 맞췄습니다(사용 가이드 개정 v1.21.8).",
+    "시나리오 편집 화면에서 '입력창에 값 입력하기' 단계의 [아이디 값 사용]·[비밀번호 값 사용] 버튼이 어정쩡하게 줄바꿈되던 배치를 고쳤습니다. 이제 값 칸과 두 버튼이 둘째 줄에 나란히 보이고, 삭제 버튼도 다른 버튼과 같은 크기로 맞췄습니다.",
+    "사용 가이드를 새 버전에 맞췄습니다(사용 가이드 개정 v1.21.10).",
     "새 버전은 모든 구매자에게 무료로 제공됩니다."
   ],
-  "publishedAt": "2026-12-22T04:08:48.643Z"
+  "publishedAt": "2026-12-29T02:23:30.241Z"
 }
