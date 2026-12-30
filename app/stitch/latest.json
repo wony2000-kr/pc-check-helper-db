@@ -1,15 +1,15 @@
 {
   "format": 1,
   "product": "stitch",
-  "version": "1.1.1",
-  "file": "Stitch-Setup-1.1.1.exe",
-  "url": "https://github.com/wony2000-kr/pc-check-helper-db/releases/download/stitch-v1.1.1/Stitch-Setup-1.1.1.exe",
-  "page": "https://github.com/wony2000-kr/pc-check-helper-db/releases/tag/stitch-v1.1.1",
-  "size": 101520323,
-  "sha256": "e78a661aecf38d5dd4a001123511871d7df95fac846ab99e4797ded08b34fd87",
+  "version": "1.1.2",
+  "file": "Stitch-Setup-1.1.2.exe",
+  "url": "https://github.com/wony2000-kr/pc-check-helper-db/releases/download/stitch-v1.1.2/Stitch-Setup-1.1.2.exe",
+  "page": "https://github.com/wony2000-kr/pc-check-helper-db/releases/tag/stitch-v1.1.2",
+  "size": 101520612,
+  "sha256": "46d6342ccf22372a2354683adfff06cd880ba0de5319600eb773bf9a9b52b7cd",
   "notes": [
-    "앱 아이콘을 새로 만들었어요.",
-    "이용약관에 제3자를 위한 유료 제작 대행 금지를 명시했어요."
+    "프로그램을 실행하면 화면 가득(최대화)으로 열려요.",
+    "화면의 안내 문구를 앱에 맞게 다듬었어요."
   ],
-  "publishedAt": "2026-12-10T06:31:12.894Z"
+  "publishedAt": "2026-12-30T08:22:27.071Z"
 }
